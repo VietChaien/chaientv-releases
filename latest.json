@@ -1,19 +1,19 @@
 {
-  "version": "0.5.9",
-  "versionCode": 17,
-  "notes": "ChaienTV 0.5.9\n- TV: hộp \"Tiếp tục xem?\" của trình phát giờ chọn được bằng remote — ◀ ▶ chuyển giữa \"Tiếp tục xem\" và \"Xem lại từ đầu\", OK để chọn.\n- Mở phim nhanh hơn (từ 0.5.8).",
+  "version": "0.6.0",
+  "versionCode": 18,
+  "notes": "Sửa: bấm Tập kế / Tập trước / chọn tập / đổi nguồn khi đang xem giờ chuyển tập ngay. Trang phim nhớ đúng nguồn đã xem.",
   "apks": {
     "mobile": {
-      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.5.9/ChaienTV-mobile-0.5.9.apk",
-      "sha256": "e70bd23a640b60177a13743018cfb7b8cfc9fbfeeb3281936023ef6dd81b3de9"
+      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.6.0/ChaienTV-mobile-0.6.0.apk",
+      "sha256": "3c450a7a8ed118328ed49a000d9228172f1b1a05c6b89a5dec71a257fc94b4ca"
     },
     "tv-armeabi-v7a": {
-      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.5.9/ChaienTV-tv-0.5.9-armeabi-v7a.apk",
-      "sha256": "43510cf5cf8fa69a4bc0364465b0acee0fa7bf3b5396bfb192eef611f6e0c8b6"
+      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.6.0/ChaienTV-tv-0.6.0-armeabi-v7a.apk",
+      "sha256": "5c285a0f0ed8afa7201a6ad1e1d71ab1fdd40f544ccbca44d7fd86fe5fa6acbd"
     },
     "tv-arm64-v8a": {
-      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.5.9/ChaienTV-tv-0.5.9-arm64-v8a.apk",
-      "sha256": "efcea596e912a15a9871ea2003b90a0f1f6bd382ed6694f03a45aae2da3fe0fa"
+      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.6.0/ChaienTV-tv-0.6.0-arm64-v8a.apk",
+      "sha256": "10b62974aa5713bc099198a3fd21f9f83fcb09877915dd3bb211da3667b41739"
     }
   }
 }
