@@ -1,19 +1,19 @@
 {
-  "version": "0.5.7",
-  "versionCode": 15,
-  "notes": "ChaienTV 0.5.7\n- Tự cập nhật từ GitHub: mở app là biết có bản mới, bấm Cập nhật để tải và cài.\n- Nhấn giữ OK (TV) hoặc giữ ngón tay trên ảnh bìa để thêm/bỏ Danh sách và Xem tiếp.\n- Nút Xoá khỏi Xem tiếp ở trang phim trên TV.",
+  "version": "0.5.8",
+  "versionCode": 16,
+  "notes": "ChaienTV 0.5.8\n- Mở phim nhanh hơn: trang phim hiện ngay tên, ảnh, mô tả; danh sách tập tải song song.\n- Tải trước trang phim khi con trỏ dừng trên thẻ, bấm OK là mở gần như tức thì.\n- Trang phim không còn phải xếp hàng sau các hàng phim của trang chủ.",
   "apks": {
     "mobile": {
-      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.5.7/ChaienTV-mobile-0.5.7.apk",
-      "sha256": "7e47b6633e036acf4842b22554a06c80ecb482bdef40d19ce0ada31ad8151d80"
+      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.5.8/ChaienTV-mobile-0.5.8.apk",
+      "sha256": "2293d4ffa17e0d0c5d2d974319247291cb40897ba1b30f4c57b02ef11d471ed3"
     },
     "tv-armeabi-v7a": {
-      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.5.7/ChaienTV-tv-0.5.7-armeabi-v7a.apk",
-      "sha256": "297f7414c491df766b3ab89eef1a857d2575b9ce01b95d7dbc8855c1d7c0aab7"
+      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.5.8/ChaienTV-tv-0.5.8-armeabi-v7a.apk",
+      "sha256": "305bd24adb6f718a537c7f9aac97a8f73c5b6c83ff1585282cfc1fdacd31755f"
     },
     "tv-arm64-v8a": {
-      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.5.7/ChaienTV-tv-0.5.7-arm64-v8a.apk",
-      "sha256": "9226bcba03a48e5f8690a0f594f666ddc9a119f7c393cac3d3a8517c887a23d7"
+      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.5.8/ChaienTV-tv-0.5.8-arm64-v8a.apk",
+      "sha256": "79890dce0c65eb767e14ee7a8d0d50ec9b808eadd118ffb9ca10cf805b0d94a7"
     }
   }
 }
