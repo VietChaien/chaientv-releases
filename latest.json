@@ -1,19 +1,19 @@
 {
-  "version": "0.6.1",
-  "versionCode": 19,
-  "notes": "Hộp cập nhật hiện cả khi quay lại app (không cần tắt hẳn). Lưu cache trên máy: mở app, trang chủ và trang phim hiện ngay rồi tự làm mới ngầm.",
+  "version": "0.6.2",
+  "versionCode": 20,
+  "notes": "Mở phim nhanh hơn trên TV: dùng lại một trình duyệt cho mọi lần phát và khởi động sẵn khi mở trang phim (trước đây mỗi lần phát phải khởi động lại, mất vài giây đến hơn 10 giây).",
   "apks": {
     "mobile": {
-      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.6.1/ChaienTV-mobile-0.6.1.apk",
-      "sha256": "9e432955ab7906a039f449227e4a0c26b2b9b1c2cdc9f0f5ef935c85701c2051"
+      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.6.2/ChaienTV-mobile-0.6.2.apk",
+      "sha256": "094761d17e8a24ce822ef5cd82b2d5fb01d8bd79036d4a406492a657d6290a9f"
     },
     "tv-armeabi-v7a": {
-      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.6.1/ChaienTV-tv-0.6.1-armeabi-v7a.apk",
-      "sha256": "626db39e7bc02439568a4cb1287004bf14333f9146b51b3d6da5996406f633f0"
+      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.6.2/ChaienTV-tv-0.6.2-armeabi-v7a.apk",
+      "sha256": "f908153331aea94f39cd8de5575bbf6ce442ddbc0ad13d4acfebfa8ed95b6838"
     },
     "tv-arm64-v8a": {
-      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.6.1/ChaienTV-tv-0.6.1-arm64-v8a.apk",
-      "sha256": "502c9da8a5294c7c821c1dbbb8d06eccc2c91811d2333ec32b734bf2e703264f"
+      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.6.2/ChaienTV-tv-0.6.2-arm64-v8a.apk",
+      "sha256": "d6cbb60779570b2928484ce19d00e48d4d3db049023e3afae51aa2c526d7951c"
     }
   }
 }
