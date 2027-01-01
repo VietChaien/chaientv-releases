@@ -1,19 +1,19 @@
 {
-  "version": "0.6.3",
-  "versionCode": 21,
-  "notes": "Cập nhật ổn định hơn: tải bị đứt thì tự thử lại và tải tiếp từ chỗ đứt, không phải tải lại từ đầu.",
+  "version": "0.6.4",
+  "versionCode": 22,
+  "notes": "Android Auto: giao diện poster vẽ thẳng lên màn hình xe (như YT Auto), chạm để chọn, vuốt để cuộn, bấm tập là phát luôn (bỏ màn hỏi đỗ xe). Điện thoại: nút 🚗 cạnh nút Xem để phát ngay trên xe; chạm được hộp \"Tiếp tục xem?\".",
   "apks": {
     "mobile": {
-      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.6.3/ChaienTV-mobile-0.6.3.apk",
-      "sha256": "af645df4063a95b279d7194c77ee90af987b4d95a87793ca0f6103a0ba188c14"
+      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.6.4/ChaienTV-mobile-0.6.4.apk",
+      "sha256": "c267909ffa7760d6da9ed67eab2a28faabae8fbc2961fc80b342782770435f42"
     },
     "tv-armeabi-v7a": {
-      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.6.3/ChaienTV-tv-0.6.3-armeabi-v7a.apk",
-      "sha256": "2b6dee4b4a74a1d5398b15d6abcf6118dbf5f17055f574840434d52acd01b0ec"
+      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.6.4/ChaienTV-tv-0.6.4-armeabi-v7a.apk",
+      "sha256": "38a39436478195c909eacfe6b266268ca64f053a372e4bb730ad756c78b2f1b6"
     },
     "tv-arm64-v8a": {
-      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.6.3/ChaienTV-tv-0.6.3-arm64-v8a.apk",
-      "sha256": "4c5fd6f673d1f4fa95393e921ea50b26bcd6b8170fe54b8ffee4d572c6faecdd"
+      "url": "https://github.com/VietChaien/chaientv-releases/releases/download/v0.6.4/ChaienTV-tv-0.6.4-arm64-v8a.apk",
+      "sha256": "85412a3ec97a8141aefd7109ab39a2cc5c8b9297fa03c7ef929cf12620d9dc53"
     }
   }
 }
